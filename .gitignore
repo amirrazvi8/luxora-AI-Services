@@ -1,0 +1,54 @@
+# -----------------------
+# Python
+# -----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# -----------------------
+# Virtual Environment
+# -----------------------
+venv/
+.env
+.env.*
+.venv/
+env/
+
+# -----------------------
+# FastAPI / Logs
+# -----------------------
+*.log
+logs/
+
+# -----------------------
+# LangChain / Cache
+# -----------------------
+.cache/
+langchain_cache/
+
+# -----------------------
+# OS / Editor
+# -----------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# -----------------------
+# Testing
+# -----------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# -----------------------
+# Secrets (CRITICAL)
+# -----------------------
+*.pem
+*.key
+secrets/
