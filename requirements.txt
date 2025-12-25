@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+gunicorn
+
+langchain-core
+langchain-google-genai
+langchain-mongodb
+langchain-cohere
+
+pymongo
+pydantic
+pydantic-settings
